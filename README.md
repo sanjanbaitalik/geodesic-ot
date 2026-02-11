@@ -304,19 +304,6 @@ def my_custom_distance(X_A, X_B):
     return distance_value
 ```
 
-## 📖 Citation
-
-If you use this code in your research, please cite:
-
-```bibtex
-@misc{geodesicot2026,
-  title={Geodesic Optimal Transport for Domain Adaptation},
-  author={Baitalik, Sanjan},
-  year={2026},
-  url={https://github.com/sanjanbaitalik/geodesic-ot}
-}
-```
-
 ## 📝 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
